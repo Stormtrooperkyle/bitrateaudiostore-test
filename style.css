@@ -1,0 +1,98 @@
+/* This changes the entire page background color */
+body {
+  background-color: #ffffffdf;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+/* This styles the main heading */
+h1 {
+  color: rgb(6, 6, 76);
+  text-align: center;
+}
+
+/* This styles subheadings */
+h2, h3 {
+  color: #333333;
+  font-style: italic;
+}
+
+/* This styles all paragraphs */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #555555;
+}
+
+/* This styles your navigation links */
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: navy;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: rgb(0, 98, 255);
+}
+header, footer {
+  background-color: #d3ae4a;
+  padding: 10px;
+  text-align: center;
+  img src="images/recordplayer.jpg" alt="Audio Technica Record Player Closeup" width="100%"
+}
+
+main {
+  margin: 20px auto;
+  width: 80%;
+}
+/* Style the table */
+table {
+  width: 80%;               /* table takes 80% of page width */
+  border-collapse: collapse; /* merge borders for clean look */
+  margin: 20px auto;         /* center table with margins */
+}
+
+/* Style header cells */
+th {
+  background-color: rgb(0, 0, 128); /* dark blue background */
+  color: white;              /* white text */
+  padding: 10px;
+  text-align: left;
+}
+
+/* Style data cells */
+td {
+  border: 1px solid #ddd;    /* light gray border */
+  padding: 10px;
+}
+
+/* Alternate row colors */
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* light gray for even rows */
+}
+
+.discussion-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.discussion-section h2 {
+  color: rgb(0, 0, 128);
+  text-align: center;
+  margin-bottom: 15px;
+}
+.data-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}

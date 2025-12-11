@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+      <link rel="stylesheet" href="style.css">
+  <h1>BitrateAudioStore.com</h1>   <!-- Main title of your site, shows business name -->
+  <nav>                  <!-- Navigation menu starts here -->
+    <a href="index.html">Home</a> |    <!-- Link to Home page -->
+    <a href="about.html">About</a> |   <!-- Link to About page -->
+    <a href="catalog.html">Catalog</a> |   <!-- Link to Catalog page -->
+    <a href="contact.html">Contact</a><!-- Link to Contact page -->
+  </nav>
+</header>
+<main>
+  <div class="grid-container">
+  <header><h1>Contact Us</h1></header>
+  <aside><h2>Email:</h2></aside>
+    <a href="mailto:info@bitrateaudiostore.com">info@bitrateaudiostore.com</a>
+  <aside><h2>Phone:</h2></aside>
+    <a href="tel:+12155550123">+1 (215) 555-0123</a>
+  </div>
+<!-- Flexbox Layout with Embedded Map -->
+<div class="container">
+  <div class="info">
+    <h2>Our Location</h2>
+    <p>Visit us at 123 Main Street, Philadelphia, PA.</p>
+  </div>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3055.434160998496!2d-75.21449081302806!3d40.02108508122668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6b8941ac31e5f%3A0x9f93c6b79be2e693!2sMain%20St%2C%20Philadelphia%2C%20PA%2019127!5e0!3m2!1sen!2sus!4v1761540442640!5m2!1sen!2sus"
+      width="400"
+      height="300"
+      style="border:0;"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+</main>
+
+<!-- Start of the table -->
+<table border="1"> <!-- border="1" quickly shows table borders (not best practice for pro sites, but good for learning) -->
+  
+  <!-- Table header row -->
+  <thead>
+    <tr> <!-- Table row -->
+      <th scope="col">Day</th> <!-- scope="col" marks it as a column header -->
+      <th scope="col">Store Time</th>
+      <th scope="col">Events</th>
+    </tr>
+  </thead>
+
+  <!-- Table body rows -->
+  <tbody>
+    <tr>
+      <td>Monday</td> <!-- Table data cell -->
+      <td>11 AM - 7 PM</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td> <!-- Table data cell -->
+      <td>11 AM - 7 PM</td>
+      <td>Vinyl Day: Get 20% off from any Vinyl Record!</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td> <!-- Table data cell -->
+      <td>11 AM - 7 PM</td>
+      <td>Listening Party: Catch at The Listening Room to listen new albums for free (2-5 PM)</td>
+    </tr>
+    <tr>
+      <tr>
+      <td>Thursday</td> <!-- Table data cell -->
+      <td>11 AM - 7 PM</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Friday</td> <!-- Table data cell -->
+      <td>11 AM - 7 PM</td>
+      <td>Audiophile Friday: Get 25% off of your Headphones, and Record Players, DAC/AMP Purchases!</td>
+    </tr>
+      <td>Saturday</td> <!-- Table data cell -->
+      <td>11 AM - 5 PM</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Sunday</td>
+      <td>Closed</td>
+      <td>Closed</td>
+    </tr>
+  </tbody>
+</table>
+<!-- Full contact/order form -->
+<form action="#" method="post">
+  <h2>Contact Form</h2>
+
+  <!-- Name field -->
+  <label for="name">Full Name:</label>
+  <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+  <br><br>
+
+  <!-- Email field -->
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="example@email.com" required>
+  <br><br>
+  
+  <!-- Phone field -->
+  <label for="phone">Phone:</label>
+  <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits only" required>
+  <br><br>
+
+  <!-- Password field -->
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" minlength="6" placeholder="At least 6 characters" required>
+  <br><br>
+
+  <!-- Radio buttons -->
+  <p>Opt-In for Feedback Surveys?:</p>
+  <input type="radio" id="Yes" name="Opt" value="Yes">
+  <label for="Yes">Yes</label>
+  <input type="radio" id="No" name="Opt" value="No">
+  <label for="No">No</label>
+  <br><br>
+
+  <!-- Checkboxes -->
+  <p>Select extras:</p>
+  <input type="checkbox" id="newsletter" name="extras" value="Newsletter">
+  <label for="newsletter">Newsletter</label>
+  <input type="checkbox" id="updates" name="extras" value="Updates">
+  <label for="updates">Updates</label>
+  <input type="checkbox" id="Promotions/Offers" name="extras" value="Promotions/Offers">
+  <label for="Promotions/Offers">Promotions/Offers</label>
+  <br><br>
+
+  <!-- Dropdown -->
+  <label for="US Location">US Location:</label>
+  <select id="US Location" name="US Location">
+    <option value="Philadelphia, Pennsylvania">Philadelphia, Pennsylvania</option>
+    <option value="Lancaster, Pennsylvania">Lancaster, Pennsylvania</option>
+    <option value="New York City, New York">New York City, New York</option>
+    <option value="Newark, New Jersey">Newark, New Jersey</option>
+  </select>
+  <br><br>
+
+  <!-- Submit -->
+  <button type="submit">Submit</button>
+</form>
+<footer><p>© 2025 Bitrate Audio Store</p></footer>
+</html>
+<script>
+  // Access the first form on the page
+  const form = document.querySelector("form");
+
+  // Add a listener that runs when the form is submitted
+  form.addEventListener("submit", function(event) {
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+
+    // Check that email includes @ and .
+    if (!email.includes("@") || !email.includes(".")) {
+      alert("Please enter a valid email address (must contain '@' and a domain).");
+      event.preventDefault(); // Stop form submission
+      return;
+    }
+
+    // Check that phone has exactly 10 digits and is numeric
+    if (phone.length !== 10 || isNaN(phone)) {
+      alert("Phone number must be exactly 10 digits and contain only numbers.");
+      event.preventDefault();
+      return;
+    }
+
+    // Optional success message
+    alert("Form submitted successfully!");
+  });
+</script>
